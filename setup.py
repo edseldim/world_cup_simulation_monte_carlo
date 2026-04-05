@@ -6,5 +6,8 @@ setup(
     packages=find_packages(where='src'),
     version='0.0.1',
     install_requires=[
+        'pandas',
+        'matplotlib',
+        'seaborn'
     ],
 )
