@@ -1,0 +1,8 @@
+setup.py
+src/monte_carlo_world_cup_2026_album/__init__.py
+src/monte_carlo_world_cup_2026_album/main.py
+src/monte_carlo_world_cup_2026_album/monte_carlo_simulation.py
+src/monte_carlo_world_cup_2026_album.egg-info/PKG-INFO
+src/monte_carlo_world_cup_2026_album.egg-info/SOURCES.txt
+src/monte_carlo_world_cup_2026_album.egg-info/dependency_links.txt
+src/monte_carlo_world_cup_2026_album.egg-info/top_level.txt
